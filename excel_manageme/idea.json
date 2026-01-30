@@ -1,0 +1,23 @@
+{
+  "pais": "EEUU",
+  "estados": [
+    {
+      "nombre": "Estado1",
+      "condados": [
+        {
+          "nombre": "Condado1",
+          "poblacion_total": 12345
+        }
+      ]
+    },
+    {
+      "nombre": "Estado2",
+      "condados": [
+        {
+          "nombre": "Condado2",
+          "poblacion_total": 67890
+        }
+      ]
+    }
+  ]
+}
